@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emily Roche | Leadership Coach</title>
+<meta name="description" content="Leadership coaching for public and third sector leaders and teams. Book a free 30-minute introductory call with Emily Roche.">
+<meta property="og:title" content="Emily Roche | Leadership Coach">
+<meta property="og:description" content="Leadership coaching for public and third sector leaders and teams. Book a free 30-minute introductory call with Emily Roche.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ovo&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1e3b40;--bg2:#183237;--ink:#ffffff;--soft:#dbe6e5;--mut:#a9c0bf;--rule:rgba(255,255,255,.28);--btn:#f2c8b4;--btnink:#1e3b40;--card:#f7f1ec;--cink:#1e3b40;--csoft:#43575a;--cbtn:#1e3b40;--cbtnink:#ffffff;--book:#f2c8b4;--bink:#1e3b40;--bsoft:#4a5d60;--dot:#f08a45}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip;transition:background .3s,color .3s}
+h1,h2,h3{font-family:Ovo,Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.4vw,40px)}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:500 17px/1 "EB Garamond",Georgia,serif;text-decoration:none;background:var(--btn);color:var(--btnink);border:1px solid var(--btn);transition:filter .2s}
+.btn:hover{filter:brightness(1.08)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn.line:hover{border-color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+/* header */
+header{position:relative;padding:28px max(5vw,16px) 8px;text-align:center}
+.mark{font-family:Ovo,Georgia,serif;font-size:clamp(24px,3vw,32px);text-decoration:none;display:inline-block}
+.mark span{opacity:.6;margin:0 .3em}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 24px;margin-top:12px}
+nav a{text-decoration:none;font-size:18px;padding:8px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:var(--ink)}
+.li{position:absolute;left:max(5vw,16px);top:36px;display:grid;place-items:center;width:44px;height:44px}
+.li path{fill:var(--ink)}
+/* hero */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center}
+.hero .card{grid-column:1;grid-row:1;position:relative;z-index:2;background:var(--card);color:var(--cink);padding:clamp(28px,4vw,48px);margin-right:-12%;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.hero .card h1{font-size:clamp(28px,3.2vw,38px);line-height:1.2}
+.hero .card p{font-size:19px;color:var(--csoft);margin:18px 0 26px}
+.hero .card .btn{background:var(--cbtn);border-color:var(--cbtn);color:var(--cbtnink)}
+/* how */
+.how{background:var(--bg2)}
+.how h2,.with h2{text-align:center;margin-bottom:clamp(28px,4vw,48px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.three div{text-align:center}
+.three h3{margin:14px 0 8px}
+.three p{color:var(--soft);margin:0 auto;max-width:30ch}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--dot);margin:0 auto}
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,6vw,88px)}
+.facts{margin-top:28px;border-top:1px solid var(--rule)}
+.facts div{padding:10px 0;border-bottom:1px solid var(--rule)}
+.facts b{display:block;font-family:Ovo,Georgia,serif;font-weight:400;font-size:20px}
+.facts span{color:var(--mut);font-size:15px;line-height:1.4;display:block}
+.about .txt p{color:var(--soft)}
+.about .txt blockquote{margin:36px 0 0;padding:4px 0 4px 24px;border-left:2px solid var(--dot);max-width:66ch}
+.about .txt blockquote p{font-family:Ovo,Georgia,serif;font-size:22px;line-height:1.4;color:var(--ink);margin:0 0 12px}
+.about .txt blockquote cite{font-style:italic;color:var(--mut);font-size:17px}
+.about .txt p:first-child{color:var(--ink);font-size:21px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
+/* with */
+.with ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px);max-width:920px}
+.with li{padding:20px 0;border-top:1px solid var(--rule)}
+.with li b{display:block;font-family:Ovo,Georgia,serif;font-weight:400;font-size:22px;margin-bottom:4px}
+.with li span{color:var(--soft)}
+.with .intro{text-align:center;color:var(--soft);margin:-28px auto 36px}
+.with .more{text-align:center;color:var(--soft);margin:36px auto 0;border-top:1px solid var(--rule);padding-top:28px;max-width:920px}
+/* book */
+.book{background:var(--book);color:var(--bink);text-align:center}
+.book h2{margin-bottom:18px}
+.book p{margin:0 auto 28px;color:var(--bsoft)}
+.book .btn{background:var(--bink);border-color:var(--bink);color:var(--book)}
+.book .btn.line{background:transparent;color:var(--bink);border-color:var(--bsoft)}
+.book .btn.line:hover{border-color:var(--bink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.book dl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 48px;margin:36px 0 0}
+.book dt{font-size:15px;color:var(--bsoft)}
+.book dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.msg{max-width:620px;margin:48px auto 0;padding-top:36px;border-top:1px solid color-mix(in srgb,var(--bink) 25%,transparent);text-align:left}
+.msg h3{text-align:center;margin-bottom:20px}
+.msg .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.msg label{display:block;font-size:17px;margin-bottom:4px}
+.msg input,.msg textarea{display:block;width:100%;margin-bottom:18px;padding:11px 14px;min-height:48px;font:18px/1.45 "EB Garamond",Georgia,serif;color:var(--bink);background:#fff;border:1px solid var(--bsoft);border-radius:6px}
+.msg textarea{resize:vertical}
+.msg input:focus-visible,.msg textarea:focus-visible,.book .btn:focus-visible{outline:2px solid var(--bink);outline-offset:2px}
+.msg [aria-invalid=true]{border:2px solid #a3261b}
+.msg .hp{display:none}
+.msg .btn{display:flex;margin:4px auto 0;cursor:pointer}
+.msg .btn:disabled{opacity:.6;cursor:default}
+.book .msg .status{text-align:center;font-size:17px;margin:14px auto 0;color:var(--bink)}
+footer{text-align:center;color:var(--mut);font-size:16px;padding:40px 16px 56px}
+footer b{display:block;color:var(--ink);font-family:Ovo,Georgia,serif;font-weight:400;font-size:20px;margin-bottom:6px}
+.privacy{max-width:720px;margin:20px auto 0}
+.privacy summary{display:inline-block;cursor:pointer;padding:10px 12px;text-decoration:underline;text-underline-offset:4px;color:var(--soft)}
+.privacy summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.privacy div{text-align:left;color:var(--soft);font-size:18px;padding-top:12px}
+.privacy h3{font-size:21px;color:var(--ink);margin:24px 0 6px}
+/* photo version */
+.top{background:linear-gradient(rgba(20,18,15,.5),rgba(20,18,15,.2) 45%,rgba(20,18,15,.35)),url(photos/mugs.jpg) 50% 60%/cover;color:#fff}
+.top .mark,.top nav a{color:#fff}
+.top .li path{fill:#fff}
+.top nav a:hover{border-color:#fff}
+.top .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(66vh,600px)}
+.top .hero .card{margin-right:0;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.grass{background:linear-gradient(rgba(45,32,15,.4),rgba(45,32,15,.4)),url(photos/grass.jpg) center/cover;color:#fff;text-align:center;padding-block:clamp(84px,12vw,168px)}
+.grass p{font-family:Ovo,Georgia,serif;font-size:clamp(24px,3vw,36px);line-height:1.3;margin:0 auto;max-width:34ch;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.grass p.cite{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:20px;line-height:1.4;margin-top:24px;max-width:none}
+.about .pf{width:min(220px,60%);height:auto;aspect-ratio:1;object-fit:cover;object-position:65% 50%;border-radius:50%;margin-bottom:28px}
+.credit{display:block;margin-top:8px;font-size:14px}
+@media(max-width:560px){.msg .two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.top .hero .wrap{min-height:0;grid-template-columns:minmax(0,1fr)}.top .hero .card{margin:0}.top .hero{padding-top:24px}}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}.with ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .card{grid-row:2;margin:-48px 0 0}.li{position:static;margin:0 auto 4px}header{display:flex;flex-direction:column;align-items:center}}
+</style>
+</head>
+<body>
+<main id="top">
+<div class="top">
+<header>
+  <a class="li" href="https://www.linkedin.com/in/emily-r-673a202a" aria-label="LinkedIn">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+  </a>
+  <a class="mark" href="#top">Emily Roche<span>|</span>Leadership Coach</a>
+  <nav aria-label="Main">
+    <a href="#how">How I coach</a>
+    <a href="#about">About me</a>
+    <a href="#with">Who I work with</a>
+    <a href="#book">Contact me</a>
+  </nav>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div class="card">
+      <h1>“Deep support and insightful, constructive challenge”</h1>
+      <p>Leadership coaching for public and third sector leaders and teams, from someone who has led in the public sector herself.</p>
+      <a class="btn" href="https://calendar.app.google/sdqCsDqBGWerxy1Y8" target="_blank" rel="noopener">Book a free 30-minute call</a>
+    </div>
+  </div>
+</section>
+
+</div>
+<section class="how band" id="how">
+  <div class="wrap">
+    <h2>How I coach</h2>
+    <div class="three">
+      <div><div class="dot"></div><h3>Deep support</h3><p>A confidential space where you can think honestly, with someone who understands the realities of senior public and third sector roles.</p></div>
+      <div><div class="dot"></div><h3>Insightful, constructive challenge</h3><p>Questions and feedback that cut through, surface blind spots and help you see the situation differently.</p></div>
+      <div><div class="dot"></div><h3>Change that happens</h3><p>Clear next steps that fit who you are, so the change you want in your leadership or your life moves from intention to action.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="grass" aria-label="Client testimonial"><p>“Emily has a way of turning muddled thinking into clear next steps. Her questions gave me the perspective and confidence to stop sitting and stewing on decisions and start acting on them.”</p><p class="cite">Director, not-for-profit</p></section>
+
+<section class="about band" id="about">
+  <div class="wrap">
+    <div>
+      <img class="pf" src="headshot.jpg" alt="Emily Roche, smiling, in a navy jacket and orange earrings" width="496" height="496">
+      <h2>About me</h2>
+      <div class="facts">
+        <div><b>Ten years</b><span>coaching and mentoring leaders</span></div>
+        <div><b>ILM Level 7</b><span>Certificate in Senior and Executive Coaching</span></div>
+        <div><b>Director and Partner</b><span>in the civil service and public sector consultancy</span></div>
+      </div>
+    </div>
+    <div class="txt">
+      <p>I care deeply about public services working well for those who need them most. That's why I lead in the public sector, and why I coach others.</p>
+      <p>I coach from inside the reality of the job. I currently lead in the public sector as part of a job share, having held senior roles both full-time and part-time while raising a young family.</p>
+      <p>My career has taken me to Director in the civil service and Partner in public sector consultancy. I've led operational turnarounds in local social care services, major policy reform in education, emergency care and adult social care, and organisational transformation across government departments, always focused on measurable impact and stronger teams.</p>
+      <p>Along the way I have navigated a fair few exciting, but wobbly, career transitions, including changing sectors entirely after parental leave.</p>
+      <p>I've coached and mentored leaders and teams for ten years, including in the civil service, local government, the not-for-profit sector and public sector consultancy. I hold an ILM Level 7 Certificate in Senior and Executive Coaching and am a member of the Henley Centre for Coaching at Henley Business School.</p>
+      <blockquote><p>“Working with Emily helped me transform challenging leadership feedback into valuable self-awareness and action. The progress has been rapid, the conversations consistently insightful, and the impact on my leadership has been significant.”</p><cite>Senior Civil Servant</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="with band" id="with">
+  <div class="wrap">
+    <h2>Who I work with</h2>
+    <p class="intro">I keep my practice deliberately small, so every client gets my full attention. I coach leaders and teams in, or aligned to, the public and third sectors, most often on:</p>
+    <ul>
+      <li><b>Moving sectors or stepping up</b><span>Successfully moving between sectors, or stepping up into your next role.</span></li>
+      <li><b>Leading well at scale</b><span>Across very large teams or complex systems.</span></li>
+      <li><b>Looking after yourself</b><span>While achieving big things, striving for high standards, or working under intense scrutiny.</span></li>
+      <li><b>Work and family</b><span>Navigating your work ambitions alongside a young family.</span></li>
+    </ul>
+    <p class="more">I also offer team coaching and facilitation.</p>
+  </div>
+</section>
+
+<section class="book band" id="book">
+  <div class="wrap">
+    <h2>Curious? Let's have a chat</h2>
+    <p>Book a free 30-minute introductory call as a no-pressure way to discuss whether coaching with me is the right fit.</p>
+    <div class="cta">
+      <a class="btn" href="https://calendar.app.google/sdqCsDqBGWerxy1Y8" target="_blank" rel="noopener">Book a free 30-minute call</a>
+      <a class="btn line" href="https://www.linkedin.com/in/emily-r-673a202a">Find me on LinkedIn</a>
+    </div>
+    <form id="msg" class="msg" novalidate hidden>
+      <h3>Or send me a message</h3>
+      <div class="two">
+        <div><label for="m-name">Your name</label><input id="m-name" name="name" type="text" autocomplete="name" required></div>
+        <div><label for="m-email">Your email</label><input id="m-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label for="m-text">Your message</label>
+      <textarea id="m-text" name="message" rows="5" required></textarea>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send message</button>
+      <p class="status">I'll only use your details to reply. <a href="#privacy">Privacy note</a></p>
+      <p id="m-status" class="status" role="status"></p>
+    </form>
+    <dl>
+      <div><dt>Introductory call</dt><dd>30 minutes, free, by video</dd></div>
+      <div><dt>Coaching</dt><dd>One-to-one, team coaching and facilitation</dd></div>
+      <div><dt>Based in</dt><dd>Oxfordshire, UK</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <b>Emily Roche Coaching Ltd</b>
+  &copy; <span id="yr">2026</span> Emily Roche Coaching Ltd. All rights reserved.
+  <span class="credit">Photos by Priscilla Du Preez and Eugene Golovesov on Unsplash.</span>
+  <details id="privacy" class="privacy">
+    <summary>Privacy note</summary>
+    <div>
+      <p>This note explains how Emily Roche Coaching Ltd uses personal information collected through this website. The company is responsible for that information.</p>
+      <h3>What I collect and why</h3>
+      <p>If you send me a message, I receive your name, your email address and whatever you write. If you book a call, I receive the details you enter on the booking page. I use this to reply to you, arrange our call and discuss whether coaching is right for you. I won't add you to a mailing list or sell your information.</p>
+      <p>My legal basis is legitimate interests: responding to people who contact me. If you ask about working together, it is also to take steps you've requested before a contract. Please don't include sensitive details, such as health information, in a message.</p>
+      <h3>Who else handles it</h3>
+      <p>I use Google for email, messages and bookings. This website is hosted by GitHub and loads its fonts from Google, so both receive technical information such as your IP address when you visit. These companies may process information outside the UK, under their own data protection safeguards.</p>
+      <p>I don't use advertising or analytics cookies on this website.</p>
+      <h3>How long I keep it</h3>
+      <p>I keep messages and booking details only for as long as I need them to deal with your enquiry or to meet legal obligations.</p>
+      <h3>Your rights</h3>
+      <p>You can ask to see, correct or delete the information I hold about you, or object to or ask me to limit how I use it. Contact me through this website or on LinkedIn. If you're unhappy with how I've handled your information, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
+      <p>Last updated: 1 January 2027</p>
+    </div>
+  </details>
+</footer>
+
+<script>
+{
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const note=document.getElementById('privacy');
+  const openNote=()=>{if(location.hash==='#privacy')note.open=true};
+  document.querySelectorAll('a[href="#privacy"]').forEach(a=>a.addEventListener('click',()=>{note.open=true}));
+  addEventListener('hashchange',openNote);openNote();
+  // Paste the Google web app address (ends in /exec) here to switch the message box on.
+  const FORM_ENDPOINT='';
+  const form=document.getElementById('msg'),status=document.getElementById('m-status');
+  const fields=[...form.querySelectorAll('[required]')],send=form.querySelector('button');
+  form.hidden=!FORM_ENDPOINT;
+  fields.forEach(f=>f.addEventListener('input',()=>f.removeAttribute('aria-invalid')));
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const bad=fields.filter(f=>!f.value.trim()||!f.checkValidity());
+    fields.forEach(f=>bad.includes(f)?f.setAttribute('aria-invalid','true'):f.removeAttribute('aria-invalid'));
+    if(bad.length){status.textContent='Please add your name, a valid email address and a message.';bad[0].focus();return}
+    if(!FORM_ENDPOINT){status.textContent="Not sent: this is a preview and the form isn't connected yet.";return}
+    send.disabled=true;status.textContent='Sending…';
+    try{
+      const res=await fetch(FORM_ENDPOINT,{method:'POST',body:new URLSearchParams(new FormData(form))});
+      if(!res.ok||!(await res.json()).ok)throw new Error('not accepted');
+      form.reset();status.textContent="Thank you, your message has been sent.";
+    }catch(err){status.textContent="Sorry, that didn't send. Please try again, or book a call instead."}
+    send.disabled=false;
+  });
+}
+</script>
+</body>
+</html>
