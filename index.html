@@ -246,7 +246,7 @@ footer b{display:block;color:var(--ink);font-family:Ovo,Georgia,serif;font-weigh
   document.querySelectorAll('a[href="#privacy"]').forEach(a=>a.addEventListener('click',()=>{note.open=true}));
   addEventListener('hashchange',openNote);openNote();
   // Paste the Google web app address (ends in /exec) here to switch the message box on.
-  const FORM_ENDPOINT='';
+  const FORM_ENDPOINT='https://script.google.com/macros/s/AKfycbwnZ5Mi298n80lLYugpf12kMCzjlRJpB4_U06JBsz45eaxmzaZbXUijIYs8WimOum36/exec';
   const form=document.getElementById('msg'),status=document.getElementById('m-status');
   const fields=[...form.querySelectorAll('[required]')],send=form.querySelector('button');
   form.hidden=!FORM_ENDPOINT;
